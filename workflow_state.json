@@ -1,0 +1,47 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "Game Board Input",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "tictactoe_agent",
+        "type": "Agent",
+        "label": "Tic-Tac-Toe AI",
+        "nodeCategory": "agent"
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "AI Move & Commentary",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      {
+        "source": "input_node",
+        "target": "tictactoe_agent"
+      },
+      {
+        "source": "tictactoe_agent",
+        "target": "output_node"
+      }
+    ]
+  },
+  "agents": [
+    {
+      "agent_id": "698db733f5a7bcee1650d96f",
+      "name": "Tic-Tac-Toe AI",
+      "description": "Intelligent AI that plays tic-tac-toe with multiple difficulty levels (beginner, medium, unbeatable). Analyzes board state, makes strategic moves, provides conversational gaming experience.",
+      "agent_type": "json",
+      "accessor": "result",
+      "response_schema_file": "response_schemas/tic_tac_toe_ai_response.json",
+      "has_module_outputs": false
+    }
+  ],
+  "theme": "emerald-dark",
+  "project_name": "AI Tic-Tac-Toe Opponent"
+}

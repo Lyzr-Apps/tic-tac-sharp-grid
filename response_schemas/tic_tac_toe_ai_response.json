@@ -1,0 +1,22 @@
+{
+  "agent_name": "Tic-Tac-Toe AI",
+  "agent_id": "698db733f5a7bcee1650d96f",
+  "description": "Intelligent AI that plays tic-tac-toe with multiple difficulty levels (beginner, medium, unbeatable). Analyzes board state, makes strategic moves, provides conversational gaming experience.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "move": "number",
+      "commentary": "string",
+      "gameStatus": "string"
+    }
+  },
+  "example_response": {
+    "result": {
+      "move": 0,
+      "commentary": "Brief comment about the move or game state",
+      "gameStatus": "Current game status"
+    }
+  }
+}
